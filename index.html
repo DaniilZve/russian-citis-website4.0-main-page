@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторная работа Bootstrap</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body>
+    <header class="container-fluid mb-4">
+        <nav class="navbar p-0 navbar-expand-md  bg-dark navbar-dark">
+            <a class="navbar-brand ms-3 text-success fw-bold" href="#">Топ городов России</a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav text-center ms-md-auto">
+                    <li class="nav-item bg-success">
+                        <a class="nav-link text-light" href="#">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#">Список городов</a>
+                    </li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <div class="container mb-4">
+        <div class="row g-2">
+            <div class="col-12 col-xl-3">
+                <div class="ratio ratio-4x3 h-100">
+                    <img class="object-fit-cover rounded-4" src="images2/VDK.jpg" alt="Рисунок города 1">
+                </div>
+            </div>
+
+            <div class="col-12 col-xl-6">
+                <div class="row g-2">
+                    <div class="col-12 col-md-6">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover rounded-4" src="images2/EKB.jpg" alt="Рисунок города 2">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover rounded-4" src="images2/Kaliningrad.jpg" alt="Рисунок города 3">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover rounded-4" src="images2/Novosib.jpg" alt="Рисунок города 4">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="ratio ratio-4x3">
+                            <img class="object-fit-cover rounded-4" src="images2/Kazan.jpg" alt="Рисунок города 5">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-xl-3">
+                <div class="ratio ratio-4x3 h-100">
+                    <img class="object-fit-cover rounded-4" src="images2/Moskov.jpg" alt="Рисунок города 6">
+                </div>
+            </div>
+        </div>
+    </div>
+             
+    <main class="container">
+            <article class="row g-4 justify-content-around mb-4">
+                <div class="col-12 col-md-3 col-xl-2 text-center d-flex flex-column gap-3">
+                    <div class="ratio ratio-1x1">
+                        <img class="object-fit-cover rounded-circle" src="images/Khabarovsk.jpg" alt="Рисунок города 7">
+                    </div>
+                    <h5>Хабаровск</h5>
+
+                    <div>
+                        Дальневосточный ФО. Население: ~615 тыс. чел., площадь: 389 км². 
+                        Основан в 1858 году на берегу реки Амур.
+                    </div>
+                </div>
+                <div class="col-12 col-md-3 col-xl-2 text-center d-flex flex-column gap-3">
+                    <div class="ratio ratio-1x1">
+                        <img class="object-fit-cover rounded-circle" src="images/Kaliningrad.jpg" alt="Рисунок города 8">
+                    </div>
+                    <h5>Калининград</h5>
+
+                    <div>
+                        Северо-Западный ФО. Население: ~490 тыс. чел., площадь: 223 км². 
+                        Самый западный областной центр России у Балтийского моря.
+                    </div>
+                </div>
+                <div class="col-12 col-md-3 col-xl-2 text-center d-flex flex-column gap-3">
+                    <div class="ratio ratio-1x1">
+                        <img class="object-fit-cover rounded-circle" src="images/Kazan.jpg" alt="Рисунок города 9">
+                    </div>
+                    <h5>Казань</h5>
+
+                    <div>
+                        Приволжский ФО. Население: ~1,31 млн чел., площадь: 589 км². 
+                        Столица Республики Татарстан, основанная в 1005 году.
+                    </div>
+                </div>
+            </article>
+        
+
+            <article class="row g-4 mb-4">
+                <div class="col-12 col-md-6 d-flex flex-column gap-4">
+                    <div class="row g-3">
+                        <div class="col-12 col-xl-5">
+                            <div class="ratio ratio-4x3 h-100">
+                                <img class="object-fit-cover rounded-4" src="images/Sochi2.jpg" alt="Рисунок города 10">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <h4 class="h5 mb-1">Сочи</h4>
+                            <p class="mb-2">
+                                Южный ФО (Краснодарский край). Население: ~445 тыс. чел., площадь: 176 км².
+                                Крупнейший курортный город России на побережье Чёрного моря и столица Зимних Олимпийских игр 2014.
+                            </p>
+                            <a class="btn btn-primary btn-sm rounded-3 border border-black border-3" href="#">Подробнее »</a>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-12 col-xl-5">
+                            <div class="ratio ratio-4x3 h-100">
+                                <img class="object-fit-cover rounded-4" src="images/Yaroslavl2.jpg" alt="Рисунок города 11">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <h4 class="h5 mb-1">Ярославль</h4>
+                            <p class="mb-2">
+                                Центральный ФО. Население: ~567 тыс. чел., площадь: 205 км².
+                                Древнейший город на Волге, основанный в 1010 году, исторический центр которого входит в список Всемирного наследия ЮНЕСКО.
+                            </p>
+                            <a class="btn btn-primary btn-sm rounded-3 border border-black border-3" href="#">Подробнее »</a>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-12 col-xl-5">
+                            <div class="ratio ratio-4x3 h-100">
+                                <img class="object-fit-cover rounded-4" src="images/Piter2.jpg" alt="Рисунок города 12">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <h4 class="h5 mb-1">Санкт-Петербург</h4>
+                            <p class="mb-2">
+                                Северо-Западный ФО (город федерального значения). Население: ~5,6 млн чел., площадь: 1439 км².
+                                Основан Петром I в 1703 году, культурная столица России и крупнейший порт на Балтике.
+                            </p>
+                            <a class="btn btn-primary btn-sm rounded-3 border border-black border-3" href="#">Подробнее »</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 d-flex flex-column gap-4">
+                    <div class="row g-3">
+                        <div class="col-12 col-xl-5">
+                            <div class="ratio ratio-4x3 h-100">
+                                <img class="object-fit-cover rounded-4" src="images/Novosib2.jpg" alt="Рисунок города 13">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <h4 class="h5 mb-1">Новосибирск</h4>
+                            <p class="mb-2">
+                                Сибирский ФО. Население: ~1,63 млн чел., площадь: 502 км².
+                                Третий по численности населения город России, крупнейший научный, промышленный и транспортный центр Сибири на реке Обь.
+                            </p>
+                            <a class="btn btn-primary btn-sm rounded-3 border border-black border-3" href="#">Подробнее »</a>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-12 col-xl-5">
+                            <div class="ratio ratio-4x3 h-100">
+                                <img class="object-fit-cover rounded-4" src="images/Murmansk2.jpg" alt="Рисунок города 14">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <h4 class="h5 mb-1">Мурманск</h4>
+                            <p class="mb-2">
+                                Северо-Западный ФО. Население: ~267 тыс. чел., площадь: 168 км².
+                                Крупнейший в мире город за Полярным кругом и важный незамерзающий арктический порт на берегу Кольского залива.
+                            </p>
+                            <a class="btn btn-primary btn-sm rounded-3 border border-black border-3" href="#">Подробнее »</a>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-12 col-xl-5">
+                            <div class="ratio ratio-4x3 h-100">
+                                <img class="object-fit-cover rounded-4" src="images/Krasnoyarsk.jpg" alt="Рисунок города 15">
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <h4 class="h5 mb-1">Красноярск</h4>
+                            <p class="mb-2">
+                                Сибирский ФО. Население: ~1,2 млн чел., площадь: 379 км².
+                                Один из крупнейших экономических и культурных центров Восточной Сибири, расположенный по обоим берегам реки Енисей.
+                            </p>
+                            <a class="btn btn-primary btn-sm rounded-3 border border-black border-3" href="#">Подробнее »</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+    </main>
+
+    <footer class="container-fluid">
+        <div class="border border-3 rounded border-black text-center"> 
+            <p>2026 г.</p>
+            <p>Звирянский Д.А.</p>
+            <p>Б9124-09.03.04(4)</p>
+        </div>
+    </footer>
+</body>
+</html>
